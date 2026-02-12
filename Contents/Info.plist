@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Hermes</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.hashicorp.hermes</string>
+	<key>IATemplateDescription</key>
+	<string>Hermes RFC document styling for HashiCorp internal RFCs</string>
+	<key>IATemplateAuthor</key>
+	<string>HashiCorp</string>
+	<key>IATemplateDocumentFile</key>
+	<string>document</string>
+</dict>
+</plist>
